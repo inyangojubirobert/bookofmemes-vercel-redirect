@@ -23,8 +23,9 @@ export default function Privacy() {
           <tr><td>Payout details</td><td>Bank name, account number and the account name your bank returns; or your USDT address</td><td>To pay your earnings, and to check payouts go only to accounts in your own name</td></tr>
           <tr><td>Marketplace and wallet activity</td><td>Listings, bids, sales, royalties, earnings, withdrawals, credit transactions</td><td>To run the marketplace, keep accurate records and meet legal duties</td></tr>
           <tr><td>AI features</td><td>Prompts and images you send to Bascardo AI and the content it generates</td><td>To generate the result you asked for</td></tr>
-          <tr><td>Ads and promotions</td><td>Promotions you buy; when someone views or taps a promotion (counted once per person per day)</td><td>To run promotions and show their results to the advertiser in totals only</td></tr>
-          <tr><td>Device and usage</td><td>App version, device type, operating system, crash information, install referral code</td><td>To keep the app working, fix bugs, and credit referrals</td></tr>
+          <tr><td>Ads and promotions</td><td>Promotions you buy; when someone views or taps a promotion (counted once per person per day); when an ad is shown inside someone&apos;s post, between quiz questions or before a chapter you chose to unlock (counted with a random code made on your phone, not your name)</td><td>To run promotions, show advertisers their results in totals only, and pay creators their share of the ad money their posts earn</td></tr>
+          <tr><td>Device and usage</td><td>App version, device type, operating system, crash information, install referral code, a notification token for push notifications, and your phone&apos;s advertising ID when Google ads are shown</td><td>To keep the app working, fix bugs, send the notifications you allow, credit referrals and show ads</td></tr>
+          <tr><td>Clip &amp; Earn (only if you join)</td><td>A one-way scrambled code made from your phone&apos;s ID (we never store the ID itself, and the code can&apos;t be turned back into it); the Clipper Terms version you accepted; whether you said you are 18 or older; the AI credits you receive</td><td>To give starting AI credits only once per phone, to stop duplicate accounts and referral fraud, and to keep a record of credits. It isn&apos;t used for advertising or shared with anyone.</td></tr>
         </tbody>
       </table>
       <p>We don&apos;t sell your personal data.</p>
@@ -40,7 +41,8 @@ export default function Privacy() {
         <li><strong>TRON and BNB Smart Chain networks</strong>: USDT payments. Blockchain transactions are public by design and can&apos;t be deleted by anyone.</li>
         <li><strong>Agora</strong>: voice and video calls.</li>
         <li><strong>Runware</strong> and <strong>Anthropic</strong>: generating AI images, video, voice and chat replies from your prompts.</li>
-        <li><strong>Google AdMob</strong>: if ads from Google are shown in the app, Google may use your device&apos;s advertising ID. You can reset or turn off ad personalisation in your phone&apos;s settings.</li>
+        <li><strong>Google AdMob</strong>: shows ads inside posts, between quiz questions, and when you choose to watch an ad to unlock a chapter. Google receives your phone&apos;s advertising ID, approximate location (from your internet address), and basic device and ad-interaction data to show ads, measure them and prevent fraud. We ask Google for non-personalised ads only, and for child-safe ads in the kids section. You can reset or delete your advertising ID in your phone&apos;s settings.</li>
+        <li><strong>Google Firebase Cloud Messaging</strong>: delivering push notifications (it receives your phone&apos;s notification token, not your messages).</li>
         <li><strong>Microlink</strong>: building previews of links you share in chat (it receives the link, not who sent it).</li>
       </ul>
       <p>
@@ -53,6 +55,8 @@ export default function Privacy() {
         <li>Account, content and messages: until you delete them or your account.</li>
         <li>Payment, marketplace and payout records: kept after account deletion, without your name, for as long as tax, accounting and anti-fraud laws require (usually up to 6 years).</li>
         <li>Content you sold stays with the buyer after you leave, credited to &quot;deleted user&quot;.</li>
+        <li>The Clip &amp; Earn phone code: kept even after you delete your account, so starting credits can&apos;t be claimed again on the same phone. It can&apos;t identify you or your phone on its own.</li>
+        <li>Ad view counts: kept with the month&apos;s earnings records, as accounting records.</li>
         <li>Backups are overwritten on a rolling basis.</li>
       </ul>
 

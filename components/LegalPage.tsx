@@ -8,7 +8,7 @@ import type { ReactNode } from 'react';
 // Shown on every legal page. Change here if the address or entity changes.
 export const CONTACT_EMAIL = 'support@bookofmemes.cc';
 export const OPERATOR = 'Book of Memes';
-export const LAST_UPDATED = '17 November 2026';
+export const LAST_UPDATED = '4 December 2026';
 
 export default function LegalPage({ title, description, children }: { title: string; description: string; children: ReactNode }) {
   return (
