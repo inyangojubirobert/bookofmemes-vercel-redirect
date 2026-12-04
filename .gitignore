@@ -179,3 +179,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 >>>>>>> eb2dadf (Initial commit: email confirmation redirect setup)
+
+# The web app (public/app) keeps its fonts, sounds and images under assets/node_modules: they must be deployed.
+!public/app/assets/node_modules/
