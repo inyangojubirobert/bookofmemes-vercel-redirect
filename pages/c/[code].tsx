@@ -18,6 +18,13 @@ interface ClipData {
 }
 interface Props { data: ClipData | null }
 
+// Link previews (WhatsApp, X, Facebook) are wide (1.91:1); the clip card is 9:16.
+// For Cloudinary cards, a 1200×630 version with the whole card centred on the app colour.
+const previewImage = (url: string) =>
+  /res\.cloudinary\.com\/[^/]+\/image\/upload\//.test(url)
+    ? url.replace('/image/upload/', '/image/upload/c_pad,w_1200,h_630,b_rgb:0e1430/')
+    : url;
+
 const name = (p: Person) => (p?.username ? `@${p.username}` : p?.full_name || 'the creator');
 
 export default function ClipPage({ data }: Props) {
@@ -45,14 +52,14 @@ export default function ClipPage({ data }: Props) {
         <meta property="og:site_name" content="Book of Memes" />
         <meta property="og:title" content={clip.title} />
         <meta property="og:description" content={description} />
-        <meta property="og:image" content={clip.image_url} />
-        <meta property="og:image:width" content="1080" />
-        <meta property="og:image:height" content="1920" />
+        <meta property="og:image" content={previewImage(clip.image_url)} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
         <meta property="og:url" content={url} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={clip.title} />
         <meta name="twitter:description" content={description} />
-        <meta name="twitter:image" content={clip.image_url} />
+        <meta name="twitter:image" content={previewImage(clip.image_url)} />
         <link rel="canonical" href={url} />
       </Head>
 
