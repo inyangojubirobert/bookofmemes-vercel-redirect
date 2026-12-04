@@ -31,15 +31,15 @@ export default function ChildSafety() {
 
       <h2>3. How we prevent it</h2>
       <ul>
-        <li>Bascardo AI refuses any picture or video request that pairs a minor with sexual content, before it reaches an AI model, and the AI models we use apply their own safety filters.</li>
-        <li>Every post, comment and account has a <strong>Report</strong> option in the app, with a dedicated <strong>Child sexual abuse or exploitation</strong> reason.</li>
+        <li>Bascardo AI refuses any picture or video request that pairs a minor with sexual content, before it reaches an AI model, and the AI models we use apply their own safety filters. The same check runs on the text of Clip &amp; Earn clips before they are published.</li>
+        <li>Every post, clip, comment, account and private chat has a <strong>Report</strong> option in the app, with a dedicated <strong>Child sexual abuse or exploitation</strong> reason.</li>
         <li>Anyone can <strong>block</strong> another user, which hides their posts and comments and stops them messaging.</li>
       </ul>
 
       <h2>4. How to report a concern</h2>
       <ol>
         <li>
-          <strong>In the app:</strong> tap <strong>⋯</strong> on the post or profile (or long-press a comment) → <strong>Report</strong> →
+          <strong>In the app:</strong> tap <strong>⋯</strong> on the post, clip or profile (or long-press a comment, or open the menu in a chat) → <strong>Report</strong> →
           <strong> Child sexual abuse or exploitation</strong>.
         </li>
         <li>
@@ -59,6 +59,7 @@ export default function ChildSafety() {
         <li>We review them and act within 24 hours: we remove the content and suspend the account so it can no longer sign in.</li>
         <li>Where we find apparent CSAM, we preserve the information required by law and report it to the National Center for Missing &amp; Exploited Children (NCMEC) and to the relevant national authorities, including the police in the country concerned.</li>
         <li>We cooperate with law enforcement requests made through lawful process.</li>
+        <li>We comply with the child safety laws that apply to us, including the duty to report child sexual abuse material to the authorities.</li>
       </ul>
 
       <h2>6. Child safety contact</h2>
