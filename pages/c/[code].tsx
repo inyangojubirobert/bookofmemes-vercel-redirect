@@ -12,7 +12,7 @@ const SITE = 'https://bookofmemes.cc';
 
 type Person = { username?: string | null; full_name?: string | null } | null;
 interface ClipData {
-  clip: { short_code: string; title: string; teaser: string; caption?: string; image_url: string; ai_generated: boolean; hashtags: string[] };
+  clip: { short_code: string; title: string; teaser: string; caption?: string; image_url: string; video_url?: string | null; ai_generated: boolean; hashtags: string[] };
   clipper: (Person & { referral_code?: string | null }) | null;
   original: { item_type: string; item_id: string; title: string; creator: Person; view_label: string };
 }
@@ -60,10 +60,16 @@ export default function ClipPage({ data }: Props) {
         <meta name="twitter:title" content={clip.title} />
         <meta name="twitter:description" content={description} />
         <meta name="twitter:image" content={previewImage(clip.image_url)} />
+        {clip.video_url ? <meta property="og:video" content={clip.video_url} /> : null}
+        {clip.video_url ? <meta property="og:video:type" content="video/mp4" /> : null}
         <link rel="canonical" href={url} />
       </Head>
 
-      <img src={clip.image_url} alt={clip.title} style={S.card} />
+      {clip.video_url ? (
+        <video src={clip.video_url} poster={clip.image_url} controls playsInline loop style={S.card} />
+      ) : (
+        <img src={clip.image_url} alt={clip.title} style={S.card} />
+      )}
 
       <a href={joinUrl} style={S.btn}>{original.view_label} in the app →</a>
 
